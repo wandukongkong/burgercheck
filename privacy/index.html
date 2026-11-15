@@ -31,15 +31,17 @@
   <div class="top"><a href="../"><img src="../logo.svg" alt="버거체크"></a><a href="#en">English</a></div>
 
   <h1>개인정보 처리방침</h1>
-  <p class="date">시행일 2026년 11월 3일</p>
+  <p class="date">시행일 2026년 11월 15일</p>
 
-  <p>버거체크(이하 「앱」)는 회원 가입이 없고, 이름·이메일·전화번호 같은 개인을 알아볼 수 있는 정보를 받지 않습니다. 앱이 다루는 정보와 그 쓰임은 아래가 전부입니다.</p>
+  <p>버거체크(이하 「앱」)는 Apple로 로그인합니다. 로그인할 때 <b>이름과 이메일은 요청하지 않으며</b>, 전화번호 같은 개인을 알아볼 수 있는 정보도 받지 않습니다. 앱이 다루는 정보와 그 쓰임은 아래가 전부입니다.</p>
 
   <h2>1. 다루는 정보와 쓰임</h2>
   <table>
     <tr><th>햄버거 사진</th><td>채점을 위해 줄인 사진을 채점 서버(Cloudflare, 미국 등 해외 데이터센터)로 보냅니다. 서버는 채점이 끝나면 사진을 버리며, <b>저장하지 않고 인공지능 학습에도 쓰지 않습니다.</b> 원본 사진은 이 기기 안에만 저장됩니다.</td></tr>
-    <tr><th>기기 무작위 ID</th><td>앱을 처음 켤 때 기기 안에서 만든 무작위 값입니다. 하루 채점 횟수를 세기 위해 서버에 이 ID와 그날 채점한 횟수를 기록합니다. 기기 고유 번호나 광고 ID가 아닙니다.</td></tr>
-    <tr><th>접속 IP(변환값)</th><td>무료 횟수 남용을 막기 위해, 접속한 IP 주소를 그날에만 쓰는 방식으로 되돌릴 수 없게 변환(해시)한 값을 기기 ID와 함께 그날 기록에 남깁니다. <b>IP 주소 원문은 저장하지 않습니다.</b></td></tr>
+    <tr><th>Apple 계정 식별자</th><td>Apple로 로그인하면 Apple이 이 앱에만 주는 계정 번호입니다. 채점 토큰 잔액을 계정에 묶어, 앱을 다시 설치하거나 기기를 바꿔도 토큰이 남게 하는 데 씁니다. 이름·이메일이 아닙니다.</td></tr>
+    <tr><th>채점 토큰 잔액과 입출금 기록</th><td>가입 선물·광고·충전으로 받은 토큰과 채점에 쓴 토큰의 기록입니다. 계정 식별자와 함께 채점 서버(Cloudflare, 미국)에 저장합니다.</td></tr>
+    <tr><th>인앱 구매 식별자</th><td>충전 결제가 이뤄졌는지 확인하려고 결제 관리 서비스(RevenueCat)가 주는 구매 번호를 기록합니다. 카드 번호 같은 결제 정보는 받지 않습니다.</td></tr>
+    <tr><th>접속 IP(변환값)</th><td>채점 남용을 막기 위해, 접속한 IP 주소를 그날에만 쓰는 방식으로 되돌릴 수 없게 변환(해시)한 값을 그날의 시도 횟수 기록에 남깁니다. <b>IP 주소 원문은 저장하지 않습니다.</b></td></tr>
     <tr><th>위치</th><td>허용한 경우에만, 찍은 장소별로 기록을 묶는 데 씁니다. <b>기기 안에만 저장하고 서버로 보내지 않습니다.</b> 허용하지 않아도 채점은 됩니다.</td></tr>
     <tr><th>채점 기록</th><td>점수·한 줄 평·날짜·장소 이름은 기기 안에만 저장됩니다.</td></tr>
   </table>
@@ -47,14 +49,15 @@
   <h2>2. 함께 쓰는 서비스</h2>
   <ul>
     <li><b>Cloudflare</b> — 채점 서버와 인공지능 모델 실행. 사진은 채점에만 쓰고 남기지 않습니다.</li>
-    <li><b>Google AdMob</b> — 무료 사용자에게 광고를 보여 줍니다. 앱은 <b>맞춤형이 아닌 광고만</b> 요청합니다. 광고 제공과 부정 사용 방지를 위해 Google이 기기 정보를 처리할 수 있습니다(<a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>).</li>
-    <li><b>RevenueCat</b> — 버거체크 프로 구독 상태를 확인합니다. 위의 기기 무작위 ID를 구독자 ID로 씁니다. 결제는 Apple App Store·Google Play가 처리하며 앱은 결제 정보를 보지 않습니다(<a href="https://www.revenuecat.com/privacy">RevenueCat 개인정보 처리방침</a>).</li>
+    <li><b>Google AdMob</b> — 결과 화면 아래 배너와, 원할 때 보는 보상형 광고를 보여 줍니다. 앱은 <b>맞춤형이 아닌 광고만</b> 요청합니다. 광고 제공과 부정 사용 방지를 위해 Google이 기기 정보를 처리할 수 있습니다(<a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>).</li>
+    <li><b>RevenueCat</b> — 토큰 충전 결제를 확인합니다. 위의 Apple 계정 식별자를 고객 ID로 씁니다. 결제는 Apple App Store·Google Play가 처리하며 앱은 결제 정보를 보지 않습니다(<a href="https://www.revenuecat.com/privacy">RevenueCat 개인정보 처리방침</a>).</li>
   </ul>
 
   <h2>3. 보관과 삭제</h2>
   <ul>
     <li>앱 설정의 <b>「데이터 모두 삭제」</b>를 누르거나 앱을 지우면, 기기에 있던 사진과 기록이 모두 지워집니다.</li>
-    <li>서버에는 사진이 남지 않습니다. 날짜별 채점 횟수 기록에는 기기 무작위 ID와 IP 변환값 외의 정보가 없으며, 지우기를 원하면 아래 메일로 요청해 주세요.</li>
+    <li>앱 설정의 <b>「계정 삭제」</b>를 누르면 서버의 토큰 잔액과 입출금 기록, 결제 관리 서비스의 고객 기록이 <b>즉시</b> 지워지고 Apple 로그인 연결도 끊깁니다.</li>
+    <li>서버에는 사진이 남지 않습니다. 날짜별 시도 횟수 기록은 그날이 지나면 쓰지 않습니다.</li>
   </ul>
 
   <h2>4. 아동</h2>
@@ -70,14 +73,16 @@
 
   <section id="en" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="date">Effective November 3, 2026</p>
-    <p>Burger Check (“the app”) has no accounts and does not ask for your name, email, phone number or any other information that identifies you. The list below is everything the app handles.</p>
+    <p class="date">Effective November 15, 2026</p>
+    <p>Burger Check (“the app”) uses Sign in with Apple. <b>It does not request your name or email</b>, and it does not ask for a phone number or any other information that identifies you. The list below is everything the app handles.</p>
 
     <h2>1. What we handle and why</h2>
     <table>
       <tr><th>Burger photo</th><td>A resized copy is sent to our scoring server (Cloudflare, data centers that may be outside your country, including the US). The server discards it after scoring. <b>It is not stored and not used to train AI.</b> The original photo stays on your device.</td></tr>
-      <tr><th>Random device ID</th><td>A random value created on your device the first time you open the app. To enforce the daily limit, the server records this ID and how many photos it scored that day. It is not a hardware ID or advertising ID.</td></tr>
-      <tr><th>Hashed IP</th><td>To prevent abuse of free scoring, a one-way hash of your IP address (salted per day, so days cannot be linked) is stored with the device ID in that day’s record. <b>Your IP address itself is never stored.</b></td></tr>
+      <tr><th>Apple account identifier</th><td>The account number Apple gives this app when you sign in. It ties your scoring-token balance to your account, so tokens survive reinstalls and device changes. It is not your name or email.</td></tr>
+      <tr><th>Token balance and history</th><td>Tokens received (sign-up gift, ads, top-ups) and tokens spent on scoring. Stored with the account identifier on our scoring server (Cloudflare, US).</td></tr>
+      <tr><th>In-app purchase identifier</th><td>The purchase number from our payment service (RevenueCat), used to confirm a top-up. We never receive card numbers or other payment details.</td></tr>
+      <tr><th>Hashed IP</th><td>To prevent abuse of scoring, a one-way hash of your IP address (salted per day, so days cannot be linked) is stored in that day’s attempt count. <b>Your IP address itself is never stored.</b></td></tr>
       <tr><th>Location</th><td>Only if you allow it, used to group your records by place. <b>It stays on your device and is never sent to our server.</b> Scoring works without it.</td></tr>
       <tr><th>Score history</th><td>Scores, verdicts, dates and place names are stored only on your device.</td></tr>
     </table>
@@ -85,14 +90,15 @@
     <h2>2. Third-party services</h2>
     <ul>
       <li><b>Cloudflare</b> — runs the scoring server and AI model. Photos are used for scoring only and not kept.</li>
-      <li><b>Google AdMob</b> — shows ads to free users. The app requests <b>non-personalized ads only</b>. Google may process device information to serve ads and prevent fraud (<a href="https://policies.google.com/technologies/ads">Google ads policy</a>).</li>
-      <li><b>RevenueCat</b> — checks your Burger Check Pro subscription, using the random device ID as the subscriber ID. Payments are handled by the Apple App Store or Google Play; the app never sees payment details (<a href="https://www.revenuecat.com/privacy">RevenueCat privacy policy</a>).</li>
+      <li><b>Google AdMob</b> — shows a banner below results and optional rewarded ads. The app requests <b>non-personalized ads only</b>. Google may process device information to serve ads and prevent fraud (<a href="https://policies.google.com/technologies/ads">Google ads policy</a>).</li>
+      <li><b>RevenueCat</b> — confirms token top-up payments, using the Apple account identifier above as the customer ID. Payments are handled by the Apple App Store or Google Play; the app never sees payment details (<a href="https://www.revenuecat.com/privacy">RevenueCat privacy policy</a>).</li>
     </ul>
 
     <h2>3. Retention and deletion</h2>
     <ul>
       <li>Tap <b>“Delete all data”</b> in the app’s settings, or delete the app, to remove all photos and records from your device.</li>
-      <li>No photos remain on the server. The daily count records contain nothing but the random device ID and the hashed IP; email us to have them removed.</li>
+      <li>Tap <b>“Delete Account”</b> in settings to <b>immediately</b> delete your token balance and history on our server and your customer record at our payment service, and to revoke the Sign in with Apple link.</li>
+      <li>No photos remain on the server. Daily attempt counts are not used after that day.</li>
     </ul>
 
     <h2>4. Children</h2>
