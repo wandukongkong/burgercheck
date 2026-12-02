@@ -28,22 +28,22 @@
 </head>
 <body>
 <main>
-  <div class="top"><a href="../"><img src="../logo.svg" alt="버거체크"></a><a href="#en">English</a></div>
+  <div class="top"><a href="../"><img src="../logo.svg" alt="버거체크"></a><span><a href="#en">English</a> · <a href="#ja">日本語</a></span></div>
 
   <h1>개인정보 처리방침</h1>
-  <p class="date">시행일 2026년 11월 15일</p>
+  <p class="date">시행일 2026년 12월 3일</p>
 
   <p>버거체크(이하 「앱」)는 Apple로 로그인합니다. 로그인할 때 <b>이름과 이메일은 요청하지 않으며</b>, 전화번호 같은 개인을 알아볼 수 있는 정보도 받지 않습니다. 앱이 다루는 정보와 그 쓰임은 아래가 전부입니다.</p>
 
   <h2>1. 다루는 정보와 쓰임</h2>
   <table>
-    <tr><th>햄버거 사진</th><td>채점을 위해 줄인 사진을 채점 서버(Cloudflare, 미국 등 해외 데이터센터)로 보냅니다. 서버는 채점이 끝나면 사진을 버리며, <b>저장하지 않고 인공지능 학습에도 쓰지 않습니다.</b> 원본 사진은 이 기기 안에만 저장됩니다.</td></tr>
+    <tr><th>햄버거 사진</th><td>채점을 위해 줄인 사진을 채점 서버(Cloudflare, 미국 등 해외 데이터센터)로 보냅니다. 서버는 채점이 끝나면 사진을 버리며, <b>저장하지 않고 인공지능 학습에도 쓰지 않습니다.</b> 원본 사진은 이 기기 안에만 저장됩니다. 사진을 보낼 때 앱 언어(한국어·영어·일본어)를 함께 보내 그 언어로 리포트를 씁니다.</td></tr>
     <tr><th>Apple 계정 식별자</th><td>Apple로 로그인하면 Apple이 이 앱에만 주는 계정 번호입니다. 채점 토큰 잔액을 계정에 묶어, 앱을 다시 설치하거나 기기를 바꿔도 토큰이 남게 하는 데 씁니다. 이름·이메일이 아닙니다.</td></tr>
     <tr><th>채점 토큰 잔액과 입출금 기록</th><td>가입 선물·광고·충전으로 받은 토큰과 채점에 쓴 토큰의 기록입니다. 계정 식별자와 함께 채점 서버(Cloudflare, 미국)에 저장합니다.</td></tr>
     <tr><th>인앱 구매 식별자</th><td>충전 결제가 이뤄졌는지 확인하려고 결제 관리 서비스(RevenueCat)가 주는 구매 번호를 기록합니다. 카드 번호 같은 결제 정보는 받지 않습니다.</td></tr>
     <tr><th>접속 IP(변환값)</th><td>채점 남용을 막기 위해, 접속한 IP 주소를 그날에만 쓰는 방식으로 되돌릴 수 없게 변환(해시)한 값을 그날의 시도 횟수 기록에 남깁니다. <b>IP 주소 원문은 저장하지 않습니다.</b></td></tr>
     <tr><th>위치</th><td>허용한 경우에만, 찍은 장소별로 기록을 묶는 데 씁니다. <b>기기 안에만 저장하고 서버로 보내지 않습니다.</b> 허용하지 않아도 채점은 됩니다.</td></tr>
-    <tr><th>채점 기록</th><td>점수·한 줄 평·날짜·장소 이름은 기기 안에만 저장됩니다.</td></tr>
+    <tr><th>채점 기록</th><td>점수·리포트 글·날짜·장소 이름은 기기 안에 저장됩니다. 통신이 끊기거나 채점이 오래 걸려도 같은 사진에 토큰이 두 번 쓰이지 않도록, <b>점수와 리포트 글</b>은 앱이 만든 임의의 사진 번호와 함께 채점 서버에도 <b>최대 7일</b> 보관한 뒤 지웁니다. 사진은 보관하지 않으며, 같은 사진인지 확인하는 변환값(해시)만 함께 둡니다. 날짜와 장소 이름은 서버로 보내지 않습니다.</td></tr>
   </table>
 
   <h2>2. 함께 쓰는 서비스</h2>
@@ -56,8 +56,8 @@
   <h2>3. 보관과 삭제</h2>
   <ul>
     <li>앱 설정의 <b>「데이터 모두 삭제」</b>를 누르거나 앱을 지우면, 기기에 있던 사진과 기록이 모두 지워집니다.</li>
-    <li>앱 설정의 <b>「계정 삭제」</b>를 누르면 서버의 토큰 잔액과 입출금 기록, 결제 관리 서비스의 고객 기록이 <b>즉시</b> 지워지고 Apple 로그인 연결도 끊깁니다.</li>
-    <li>서버에는 사진이 남지 않습니다. 날짜별 시도 횟수 기록은 그날이 지나면 쓰지 않습니다.</li>
+    <li>앱 설정의 <b>「계정 삭제」</b>를 누르면 서버의 토큰 잔액과 입출금 기록, 보관 중인 점수와 리포트 글, 결제 관리 서비스의 고객 기록이 <b>즉시</b> 지워지고 Apple 로그인 연결도 끊깁니다. 다만 같은 Apple 계정으로 다시 가입했을 때 가입 선물을 두 번 드리지 않도록 <b>가입한 적이 있다는 표시(가입한 시각과 삭제한 시각)</b>는 남기고, 이미 쓰인 결제 번호는 다시 쓰이지 않도록 계정과의 연결을 지운 채 남깁니다.</li>
+    <li>서버에는 사진이 남지 않습니다. 서버에 보관한 점수와 리포트 글은 <b>최대 7일</b> 뒤에 지워지고, 「계정 삭제」를 누르면 즉시 지워집니다. 날짜별 시도 횟수 기록은 그날이 지나면 쓰지 않습니다.</li>
   </ul>
 
   <h2>4. 아동</h2>
@@ -73,18 +73,18 @@
 
   <section id="en" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="date">Effective November 15, 2026</p>
+    <p class="date">Effective December 3, 2026</p>
     <p>Burger Check (“the app”) uses Sign in with Apple. <b>It does not request your name or email</b>, and it does not ask for a phone number or any other information that identifies you. The list below is everything the app handles.</p>
 
     <h2>1. What we handle and why</h2>
     <table>
-      <tr><th>Burger photo</th><td>A resized copy is sent to our scoring server (Cloudflare, data centers that may be outside your country, including the US). The server discards it after scoring. <b>It is not stored and not used to train AI.</b> The original photo stays on your device.</td></tr>
+      <tr><th>Burger photo</th><td>A resized copy is sent to our scoring server (Cloudflare, data centers that may be outside your country, including the US). The server discards it after scoring. <b>It is not stored and not used to train AI.</b> The original photo stays on your device. The app language (Korean, English or Japanese) is sent with the photo so the report is written in that language.</td></tr>
       <tr><th>Apple account identifier</th><td>The account number Apple gives this app when you sign in. It ties your scoring-token balance to your account, so tokens survive reinstalls and device changes. It is not your name or email.</td></tr>
       <tr><th>Token balance and history</th><td>Tokens received (sign-up gift, ads, top-ups) and tokens spent on scoring. Stored with the account identifier on our scoring server (Cloudflare, US).</td></tr>
       <tr><th>In-app purchase identifier</th><td>The purchase number from our payment service (RevenueCat), used to confirm a top-up. We never receive card numbers or other payment details.</td></tr>
       <tr><th>Hashed IP</th><td>To prevent abuse of scoring, a one-way hash of your IP address (salted per day, so days cannot be linked) is stored in that day’s attempt count. <b>Your IP address itself is never stored.</b></td></tr>
       <tr><th>Location</th><td>Only if you allow it, used to group your records by place. <b>It stays on your device and is never sent to our server.</b> Scoring works without it.</td></tr>
-      <tr><th>Score history</th><td>Scores, verdicts, dates and place names are stored only on your device.</td></tr>
+      <tr><th>Score history</th><td>Scores, report text, dates and place names are stored on your device. So that the same photo is never charged twice when the connection drops or scoring takes a long time, <b>the score and report text</b> are also kept on our scoring server for <b>up to 7 days</b>, together with a random photo number made by the app, and then deleted. The photo is not kept; only a one-way hash used to check that it is the same photo. Dates and place names are never sent to our server.</td></tr>
     </table>
 
     <h2>2. Third-party services</h2>
@@ -97,8 +97,8 @@
     <h2>3. Retention and deletion</h2>
     <ul>
       <li>Tap <b>“Delete all data”</b> in the app’s settings, or delete the app, to remove all photos and records from your device.</li>
-      <li>Tap <b>“Delete Account”</b> in settings to <b>immediately</b> delete your token balance and history on our server and your customer record at our payment service, and to revoke the Sign in with Apple link.</li>
-      <li>No photos remain on the server. Daily attempt counts are not used after that day.</li>
+      <li>Tap <b>“Delete account”</b> in settings to <b>immediately</b> delete your token balance and history and any stored scores and report text on our server, and your customer record at our payment service, and to revoke the Sign in with Apple link. We keep only <b>a marker that the account once existed (the sign-up time and the deletion time)</b>, so that signing up again with the same Apple account does not grant the sign-up gift twice, and the transaction numbers of purchases already used, with their link to your account removed, so that they cannot be used again.</li>
+      <li>No photos remain on the server. Scores and report text kept on the server are deleted after <b>up to 7 days</b>, or immediately when you tap “Delete account”. Daily attempt counts are not used after that day.</li>
     </ul>
 
     <h2>4. Children</h2>
@@ -109,6 +109,48 @@
 
     <h2>6. Contact</h2>
     <p>Privacy questions and deletion requests: <a href="mailto:burgercheck00@gmail.com">burgercheck00@gmail.com</a></p>
+  </section>
+
+  <hr>
+
+  <section id="ja" lang="ja">
+    <h1>プライバシーポリシー</h1>
+    <p class="date">施行日 2026年12月3日</p>
+    <p>バーガーチェック（以下「アプリ」）はAppleでサインインします。サインインの際に<b>名前とメールアドレスは求めず</b>、電話番号など個人を特定できる情報も受け取りません。アプリが扱う情報とその使い道は以下がすべてです。</p>
+
+    <h2>1. 扱う情報と使い道</h2>
+    <table>
+      <tr><th>バーガーの写真</th><td>採点のため、縮小した写真を採点サーバー（Cloudflare、米国など国外のデータセンター）に送ります。サーバーは採点が終わると写真を破棄し、<b>保存せず、AIの学習にも使いません。</b>元の写真はこの端末の中にだけ保存されます。写真を送るときにアプリの言語（韓国語・英語・日本語）も一緒に送り、その言語でレポートを書きます。</td></tr>
+      <tr><th>Appleアカウント識別子</th><td>Appleでサインインすると、Appleがこのアプリにだけ渡すアカウント番号です。採点トークンの残高をアカウントにひも付け、再インストールや機種変更をしてもトークンが残るようにするために使います。名前やメールアドレスではありません。</td></tr>
+      <tr><th>トークン残高と入出金の記録</th><td>登録特典・広告・チャージで受け取ったトークンと、採点に使ったトークンの記録です。アカウント識別子とともに採点サーバー（Cloudflare、米国）に保存します。</td></tr>
+      <tr><th>アプリ内課金の識別子</th><td>チャージの支払いが行われたかを確認するため、決済管理サービス（RevenueCat）が発行する購入番号を記録します。カード番号などの決済情報は受け取りません。</td></tr>
+      <tr><th>接続IP（変換値）</th><td>採点の不正利用を防ぐため、接続したIPアドレスをその日だけの方式で元に戻せないよう変換（ハッシュ）した値を、その日の試行回数の記録に残します。<b>IPアドレスそのものは保存しません。</b></td></tr>
+      <tr><th>位置情報</th><td>許可した場合のみ、撮影した場所ごとに記録をまとめるために使います。<b>端末の中にだけ保存し、サーバーには送りません。</b>許可しなくても採点はできます。</td></tr>
+      <tr><th>採点の記録</th><td>スコア・レポートの文章・日付・場所の名前は端末の中に保存されます。通信が切れたり採点に時間がかかったりしても同じ写真でトークンが二重に使われないよう、<b>スコアとレポートの文章</b>は、アプリが作るランダムな写真番号とともに採点サーバーにも<b>最長7日間</b>保管し、その後削除します。写真は保管せず、同じ写真かどうかを確かめるための変換値（ハッシュ）だけを一緒に置きます。日付と場所の名前はサーバーに送りません。</td></tr>
+    </table>
+
+    <h2>2. 利用しているサービス</h2>
+    <ul>
+      <li><b>Cloudflare</b> — 採点サーバーとAIモデルの実行。写真は採点にのみ使い、残しません。</li>
+      <li><b>Google AdMob</b> — 結果画面の下のバナーと、希望したときに見るリワード広告を表示します。アプリは<b>パーソナライズされていない広告のみ</b>をリクエストします。広告の配信と不正防止のため、Googleが端末情報を処理することがあります（<a href="https://policies.google.com/technologies/ads">Googleの広告ポリシー</a>）。</li>
+      <li><b>RevenueCat</b> — トークンのチャージの支払いを確認します。上記のAppleアカウント識別子を顧客IDとして使います。決済はApple App Store・Google Playが処理し、アプリは決済情報を見ません（<a href="https://www.revenuecat.com/privacy">RevenueCatのプライバシーポリシー</a>）。</li>
+    </ul>
+
+    <h2>3. 保管と削除</h2>
+    <ul>
+      <li>アプリの設定で<b>「データをすべて削除」</b>を押すか、アプリを削除すると、端末にあった写真と記録がすべて消えます。</li>
+      <li>アプリの設定で<b>「アカウント削除」</b>を押すと、サーバーのトークン残高と入出金の記録、保管中のスコアとレポートの文章、決済管理サービスの顧客記録が<b>ただちに</b>削除され、Appleでサインインの連携も解除されます。ただし、同じAppleアカウントでもう一度登録したときに登録プレゼントを二重にお渡ししないよう、<b>登録したことがあるという印(登録した時刻と削除した時刻)</b>だけは残します。また、すでに使われた決済番号は再び使われないよう、アカウントとのひも付けを消したうえで残します。</li>
+      <li>サーバーに写真は残りません。サーバーに保管したスコアとレポートの文章は<b>最長7日</b>で削除され、「アカウント削除」を押すとただちに削除されます。日ごとの試行回数の記録は、その日を過ぎると使いません。</li>
+    </ul>
+
+    <h2>4. お子さまについて</h2>
+    <p>アプリは14歳未満のお子さまを対象としておらず、お子さまの情報を意図的に受け取ることはありません。</p>
+
+    <h2>5. 変更について</h2>
+    <p>このポリシーを変更する場合は、施行日とともにこのページに掲載します。</p>
+
+    <h2>6. お問い合わせ</h2>
+    <p>個人情報に関するお問い合わせ・削除のご依頼：<a href="mailto:burgercheck00@gmail.com">burgercheck00@gmail.com</a></p>
   </section>
 </main>
 </body>
